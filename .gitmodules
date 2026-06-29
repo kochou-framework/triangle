@@ -1,0 +1,9 @@
+[submodule "ktl"]
+	path = ktl
+	url = https://github.com/kochou-framework/ktl.git
+[submodule "kochou"]
+	path = kochou
+	url = https://github.com/kochou-framework/kochou.git
+[submodule "kochou-registry"]
+	path = kochou-registry
+	url = https://github.com/kochou-framework/kochou-registry.git
