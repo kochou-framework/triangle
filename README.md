@@ -14,4 +14,4 @@ xmake run
 ```
 
 ### Result
-![image]()
+![image](https://raw.githubusercontent.com/kochou-framework/triangle/refs/heads/main/image.png)
