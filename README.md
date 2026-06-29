@@ -12,3 +12,6 @@ xmake f --kochou_log_level=5 --kochou_build_mode=debug --ktl_platform=macos --kt
 ```bash
 xmake run
 ```
+
+### Result
+![image]()
